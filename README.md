@@ -92,11 +92,6 @@ Car Express Ethiopia uses [Resend](https://resend.com) for transactional lead de
 ### 4. Where to put the credentials
 Add these variables to `backend/.env` (which is git-ignored and never committed):
 
-```dotenv
-RESEND_API_KEY=re_your_api_key_here
-EMAIL_FROM=Car Express <onboarding@resend.dev>
-FRONTEND_URL=http://localhost:5173
-```
 
 > **Security rule:** Never place `RESEND_API_KEY` in frontend `.env` files or prefix it with `VITE_`. Email sending and API keys must remain strictly server-side.
 
